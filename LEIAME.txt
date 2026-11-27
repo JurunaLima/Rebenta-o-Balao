@@ -1,0 +1,32 @@
+REBENTA O BALÃO
+===============
+
+Como jogar localmente:
+  Abre o ficheiro index.html num navegador (Chrome, Edge, Firefox, Safari).
+  Funciona também em telemóvel/tablet (toque no balão).
+
+Como publicar como site:
+  Envia TODA a pasta para qualquer alojamento estático
+  (GitHub Pages, Netlify, Vercel, servidor da escola, etc.).
+
+Ficheiros:
+  index.html   - estrutura da página
+  style.css    - aspeto (cores, balões, caixas)
+  game.js      - lógica do jogo + sons (música, vitória, derrota, estoiro)
+  questions.js - perguntas e respostas (edita este ficheiro!)
+
+Como alterar perguntas:
+  Abre questions.js e edita/adiciona blocos com { q, correct, wrong:[3 erradas] }.
+
+Ajustes rápidos (topo do game.js):
+  QUESTIONS_PER_GAME - nº de perguntas por partida
+  START_LIVES        - nº de vidas
+
+Regras:
+  - A pergunta aparece no topo; as 4 respostas em caixas coloridas em baixo.
+  - Sobem 4 balões vazios (azul, vermelho, verde, amarelo).
+  - Rebenta o balão com a cor da caixa que tem a resposta certa
+    antes de ele sair do ecrã.
+  - Errar o balão ou deixar o certo fugir custa uma vida.
+  - Os sons são gerados no próprio navegador (não precisa de ficheiros de áudio).
+    Botão 🔊 no topo para silenciar.

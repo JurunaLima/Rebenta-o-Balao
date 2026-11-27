@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Rebenta o Balão</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <header id="hud">
+    <div id="lives" aria-label="Vidas"></div>
+    <div id="progress">Pergunta <span id="qnum">0</span>/<span id="qtotal">0</span></div>
+    <div id="score">Pontos: <span id="scoreVal">0</span></div>
+    <button id="muteBtn" title="Som ligado/desligado" aria-label="Som">🔊</button>
+  </header>
+
+  <div id="question"></div>
+
+  <div id="playfield"></div>
+
+  <div id="answers">
+    <div class="answer" data-i="0"></div>
+    <div class="answer" data-i="1"></div>
+    <div class="answer" data-i="2"></div>
+    <div class="answer" data-i="3"></div>
+  </div>
+
+  <div id="overlay" class="overlay">
+    <div class="panel">
+      <h1 id="ovTitle">🎈 Rebenta o Balão</h1>
+      <p id="ovText">Lê a pergunta, vê em que caixa de cor está a resposta certa e rebenta o balão dessa cor antes de ele sair do ecrã!</p>
+      <button id="startBtn">Jogar</button>
+    </div>
+  </div>
+</div>
+
+<script src="questions.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
